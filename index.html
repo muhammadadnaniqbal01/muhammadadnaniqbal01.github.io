@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Adnan Iqbal — Computer Science and Engineering student at BGC Trust University Bangladesh.">
+  <title>Adnan Iqbal | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg:#0b1020; --panel:#121a2e; --text:#edf2ff; --muted:#a7b2cc; --accent:#75e0c1; --line:#26324b; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:radial-gradient(ellipse at 80% 0%,#1b3150 0,transparent 38%),var(--bg); color:var(--text); font-family:'DM Sans',sans-serif; line-height:1.65; }
+    a { color:inherit; text-decoration:none; }
+    .wrap { width:min(1060px, calc(100% - 40px)); margin:auto; }
+    header { padding:24px 0; display:flex; justify-content:space-between; align-items:center; gap:20px; }
+    .brand { font-family:'Space Grotesk',sans-serif; font-weight:700; letter-spacing:.3px; }
+    nav { display:flex; gap:22px; flex-wrap:wrap; color:var(--muted); font-size:.94rem; }
+    nav a:hover, .mail:hover { color:var(--accent); }
+    .hero { min-height:530px; display:flex; align-items:center; padding:80px 0 90px; }
+    .eyebrow { color:var(--accent); font-weight:700; letter-spacing:2px; text-transform:uppercase; font-size:.78rem; }
+    h1,h2,h3 { font-family:'Space Grotesk',sans-serif; line-height:1.15; }
+    h1 { font-size:clamp(3rem,8vw,5.8rem); margin:18px 0; letter-spacing:-3px; }
+    h1 span { color:var(--accent); }
+    .intro { color:var(--muted); max-width:650px; font-size:1.12rem; }
+    .actions { display:flex; gap:14px; flex-wrap:wrap; margin-top:30px; }
+    .btn { padding:12px 19px; border:1px solid var(--line); border-radius:10px; font-weight:700; }
+    .btn.primary { background:var(--accent); color:#07131b; border-color:var(--accent); }
+    section { padding:48px 0; }
+    .section-title { font-size:2rem; margin:0 0 22px; }
+    .panel { background:rgba(18,26,46,.86); border:1px solid var(--line); border-radius:18px; padding:26px; }
+    .muted { color:var(--muted); }
+    .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
+    .taglist { display:flex; flex-wrap:wrap; gap:10px; }
+    .tag { border:1px solid #38516a; background:#17263a; color:#c8f7e9; padding:8px 13px; border-radius:999px; font-size:.92rem; }
+    .project-placeholder { border:1px dashed #52627d; border-radius:12px; padding:20px; color:var(--muted); }
+    footer { border-top:1px solid var(--line); padding:25px 0 38px; color:var(--muted); font-size:.9rem; }
+    @media(max-width:650px) { header { align-items:flex-start; flex-direction:column; } nav { gap:14px; } .hero { min-height:440px; padding:55px 0; } .grid { grid-template-columns:1fr; } h1 { letter-spacing:-1.5px; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="#home">ADNAN IQBAL<span style="color:var(--accent)">.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div>
+          <div class="eyebrow">Computer Science & Engineering Student</div>
+          <h1>Hi, I'm<br><span>Adnan Iqbal.</span></h1>
+          <p class="intro">I’m a CSE student at BGC Trust University Bangladesh, interested in programming and web development. I’m learning, practising, and building my skills one step at a time.</p>
+          <div class="actions">
+            <a class="btn primary" href="#projects">Explore my work</a>
+            <a class="btn" href="mailto:muhammadadnaniqbal01@gmail.com">Contact me</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="about">
+        <div class="eyebrow">Introduction</div>
+        <h2 class="section-title">About Me</h2>
+        <div class="panel">
+          <p class="muted">Hello! I’m Adnan Iqbal, a Computer Science & Engineering student at BGC Trust University Bangladesh. I have a growing interest in programming and creating websites. I’m currently developing my foundation in C programming, HTML, and CSS.</p>
+        </div>
+      </section>
+
+      <section id="education">
+        <div class="eyebrow">Learning journey</div>
+        <h2 class="section-title">Education</h2>
+        <div class="panel">
+          <h3 style="margin:0 0 6px">BGC Trust University Bangladesh</h3>
+          <p class="muted" style="margin:0">Department of Computer Science & Engineering</p>
+        </div>
+      </section>
+
+      <section id="skills">
+        <div class="eyebrow">What I work with</div>
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="panel">
+          <div class="taglist">
+            <span class="tag">C Programming</span><span class="tag">HTML</span><span class="tag">CSS</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects">
+        <div class="eyebrow">Selected work</div>
+        <h2 class="section-title">Projects</h2>
+        <div class="project-placeholder">Projects will be added here as I create and publish them. Check back soon!</div>
+      </section>
+
+      <section id="contact">
+        <div class="eyebrow">Get in touch</div>
+        <h2 class="section-title">Contact</h2>
+        <div class="panel grid">
+          <div><h3 style="margin-top:0">Let’s connect</h3><p class="muted">Feel free to email me for academic or professional opportunities.</p></div>
+          <div><p class="muted">Email</p><a class="mail" href="mailto:muhammadadnaniqbal01@gmail.com">muhammadadnaniqbal01@gmail.com</a></div>
+        </div>
+      </section>
+    </main>
+
+    <footer>© <span id="year"></span> Adnan Iqbal. Built with HTML & CSS.</footer>
+  </div>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
